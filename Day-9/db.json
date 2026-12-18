@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Ganesh"
+    },
+    {
+      "id": "2",
+      "name": "mahesh"
+    },
+    {
+      "id": "3",
+      "name": "suresh"
+    },
+    {
+      "id": "4",
+      "name": "rajesh"
+    },
+    {
+      "id": "5",
+      "name": "ramesh"
+    }
+  ]
+}
