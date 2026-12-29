@@ -1,0 +1,16 @@
+{
+    "products": [
+        {
+            "id": "1",
+            "name": "dairymilk"
+        },
+        {
+            "id": "2",
+            "name": "kit kat"
+        },
+        {
+            "id": "3",
+            "name": "5 start"
+        }
+    ]
+}
